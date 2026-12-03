@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faded People</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wall" aria-label="The picture, one generation after another, oldest on the left"></main>
+<footer id="band">
+  <span id="title">Faded People</span>
+  <span id="left"></span>
+  <span id="right"></span>
+</footer>
+<section id="setup" hidden>
+  <h1>Setup</h1>
+  <div id="view"><video id="camera" playsinline muted></video><div id="zone"></div><div id="face"></div></div>
+  <ul>
+    <li>Model: <b id="s-model">…</b></li>
+    <li>Camera: <b id="s-camera">…</b></li>
+    <li>Person: <b id="s-person">…</b></li>
+  </ul>
+  <p id="aim">The two lines mark where a face must be. Move the camera until a person standing on the floor mark is
+  between them.</p>
+  <p><kbd>S</kbd> closes this panel, <kbd>F</kbd> fills the screen.</p>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>

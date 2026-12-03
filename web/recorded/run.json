@@ -1,0 +1,73 @@
+{
+ "parts": [
+  {
+   "here": false,
+   "frames": [
+    "a00.jpg",
+    "a01.jpg",
+    "a02.jpg",
+    "a03.jpg",
+    "a04.jpg",
+    "a05.jpg",
+    "a06.jpg",
+    "a07.jpg",
+    "a08.jpg",
+    "a09.jpg",
+    "a10.jpg",
+    "a11.jpg",
+    "a12.jpg",
+    "a13.jpg",
+    "a14.jpg",
+    "a15.jpg",
+    "a16.jpg"
+   ]
+  },
+  {
+   "here": true,
+   "frames": [
+    "b-in01.jpg",
+    "b-in02.jpg",
+    "b-in03.jpg",
+    "b-in04.jpg",
+    "b-in05.jpg",
+    "b-in06.jpg",
+    "b-in07.jpg",
+    "b-in08.jpg"
+   ]
+  },
+  {
+   "here": false,
+   "frames": [
+    "b01.jpg",
+    "b02.jpg",
+    "b03.jpg",
+    "b04.jpg",
+    "b05.jpg",
+    "b06.jpg",
+    "b07.jpg",
+    "b08.jpg",
+    "b09.jpg",
+    "b10.jpg",
+    "b11.jpg",
+    "b12.jpg",
+    "b13.jpg",
+    "b14.jpg",
+    "b15.jpg",
+    "b16.jpg"
+   ]
+  },
+  {
+   "here": true,
+   "frames": [
+    "a-in01.jpg",
+    "a-in02.jpg",
+    "a-in03.jpg",
+    "a-in04.jpg",
+    "a-in05.jpg",
+    "a-in06.jpg",
+    "a-in07.jpg",
+    "a-in08.jpg"
+   ]
+  }
+ ]
+}

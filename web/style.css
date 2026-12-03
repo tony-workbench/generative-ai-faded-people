@@ -1,0 +1,39 @@
+:root { --band: 54px; --ink: #e9e6df; --dim: #8d8a83; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #000; color: var(--ink); overflow: hidden;
+  font: 400 18px/1.2 "Helvetica Neue", Helvetica, Arial, sans-serif; }
+#wall { display: flex; height: calc(100% - var(--band)); gap: 2px; }
+.slot { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; background: #0b0b0b; }
+.slot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.slot img[hidden] { display: none; }
+.slot span { position: absolute; left: 10px; bottom: 8px; font: 500 15px/1 ui-monospace, Menlo, monospace;
+  color: #fff; text-shadow: 0 0 6px #000, 0 0 2px #000; }
+.slot.now img { animation: arrive .6s ease-out; }
+@keyframes arrive { from { opacity: .35; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .slot.now img { animation: none; } }
+#band { height: var(--band); display: flex; align-items: center; gap: 28px; padding: 0 22px; white-space: nowrap; }
+#title { font-weight: 600; letter-spacing: .04em; text-transform: uppercase; font-size: 14px; color: var(--dim); }
+#left { flex: 1; overflow: hidden; text-overflow: ellipsis; }
+#right { font: 500 17px/1 ui-monospace, Menlo, monospace; }
+#setup { position: fixed; right: 20px; top: 20px; width: 380px; padding: 16px 18px; background: #15140f;
+  border: 1px solid #3a382f; border-radius: 10px; font-size: 15px; line-height: 1.4; }
+#setup h1 { margin: 0 0 10px; font-size: 16px; }
+#setup ul { margin: 10px 0; padding: 0; list-style: none; }
+#setup p { margin: 0 0 6px; color: var(--dim); }
+#view { position: relative; background: #000; aspect-ratio: 16 / 9; overflow: hidden; }
+#view video { width: 100%; height: 100%; object-fit: contain; display: block; }
+#zone { position: absolute; top: 0; bottom: 0; border-left: 2px solid #f2c94c; border-right: 2px solid #f2c94c; }
+#face { position: absolute; border: 2px solid #6fcf97; display: none; }
+kbd { border: 1px solid #55524a; border-radius: 4px; padding: 0 5px; font: inherit; }
+#setup.recorded #view, #setup.recorded #aim { display: none; }
+/* A narrow screen: the two lines of the band sit under each other and may wrap, so neither is cut off. */
+@media (max-width: 700px) {
+  :root { --band: 84px; }
+  html, body { font-size: 15px; }
+  #band { flex-direction: column; align-items: flex-start; justify-content: center; gap: 4px; padding: 0 12px; white-space: normal; }
+  #title { display: none; }
+  #left { flex: none; }
+  #right { font-size: 14px; }
+  .slot span { left: 6px; font-size: 13px; }
+  #setup { left: 12px; right: 12px; width: auto; }
+}
