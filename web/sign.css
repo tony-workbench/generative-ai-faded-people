@@ -1,0 +1,14 @@
+html, body { background: #fff; }
+body { margin: 0; font: 400 22pt/1.35 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #111; }
+main { max-width: 17cm; margin: 2.5cm auto; }
+h1 { font-size: 40pt; margin: 0 0 1cm; letter-spacing: .02em; }
+p { margin: 0 0 .7cm; }
+.small { font-size: 15pt; color: #444; }
+/* On a phone the sign is read, not printed: screen sizes instead of paper sizes. */
+@media screen and (max-width: 700px) {
+  body { font-size: 19px; line-height: 1.45; }
+  main { max-width: none; margin: 0; padding: 36px 24px 48px; }
+  h1 { font-size: 38px; margin-bottom: 28px; }
+  p { margin-bottom: 20px; }
+  .small { font-size: 15px; }
+}

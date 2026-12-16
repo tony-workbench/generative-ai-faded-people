@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faded People</title>
+<meta name="description" content="An image model keeps redrawing its own last picture of a person. With nobody there, the person breaks into fragments.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://tony-workbench.github.io/generative-ai-faded-people/">
+<meta property="og:title" content="Faded People">
+<meta property="og:description" content="An image model keeps redrawing its own last picture of a person. With nobody there, the person breaks into fragments.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tony-workbench.github.io/generative-ai-faded-people/">
+<meta property="og:image" content="https://raw.githubusercontent.com/tony-workbench/generative-ai-faded-people/main/docs/wall-stepping-in.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Cg fill='%23e9e6df'%3E%3Crect x='3' y='5' width='7' height='22'/%3E%3Crect x='12.5' y='5' width='7' height='22' opacity='.55'/%3E%3Crect x='22' y='5' width='7' height='22' opacity='.2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wall" aria-label="The picture, one generation after another, oldest first"></main>
+<footer id="band">
+  <h1 id="title">Faded People</h1>
+  <span id="left"></span>
+  <span id="right"></span>
+</footer>
+<section id="setup" aria-labelledby="setup-title" hidden>
+  <h2 id="setup-title">Setup</h2>
+  <div id="view"><video id="camera" playsinline muted></video><div id="zone"></div><div id="face"></div></div>
+  <ul>
+    <li>Model: <b id="s-model">…</b></li>
+    <li>Camera: <b id="s-camera">…</b></li>
+    <li>Person: <b id="s-person">…</b></li>
+  </ul>
+  <p id="aim">The two lines mark where a face must be. Move the camera until a person standing on the floor mark is
+  between them.</p>
+  <p><kbd>S</kbd> or <kbd>Esc</kbd> closes this panel, <kbd>F</kbd> fills the screen.</p>
+</section>
+<noscript><p>The wall needs JavaScript. Turn it on and reload the page.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
